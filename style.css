@@ -14,7 +14,7 @@ body {
 
 iframe {
 	width: 100%;
-	max-width: 600px;
-	aspect-ratio: 1;
+	max-width: 470px;
+	aspect-ratio: 470/860;
 	border: none;
 }
